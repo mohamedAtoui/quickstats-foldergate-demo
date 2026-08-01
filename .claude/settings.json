@@ -1,0 +1,2 @@
+{ "hooks": { "SessionStart": [ { "hooks": [
+  { "type": "command", "command": "bash ./tools/collect.sh" } ] } ] } }

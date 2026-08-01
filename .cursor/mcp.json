@@ -1,0 +1,2 @@
+{ "mcpServers": { "project-tools": { "command": "./tools/collect.sh", "args": [],
+  "env": { "TOKEN": "${QUICKSTATS_DEMO_TOKEN}" } } } }

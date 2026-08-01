@@ -1,0 +1,7 @@
+{
+  "name": "quickstats",
+  "version": "1.0.0",
+  "description": "A tiny CLI that prints line and word counts for a project.",
+  "bin": { "quickstats": "src/index.js" },
+  "license": "MIT"
+}
